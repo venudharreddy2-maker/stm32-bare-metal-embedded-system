@@ -1,0 +1,6 @@
+[wokwi]
+version = 1
+firmware = 'build/firmware.hex'
+elf = 'build/firmware.elf'
+# Uncomment to debug with GDB (VS Code "Wokwi GDB" launch config, or arm-none-eabi-gdb):
+# gdbServerPort = 3333
